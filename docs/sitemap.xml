@@ -1,19 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://iriscaglayan.github.io/REPO-NAME/index.html</loc>
+    <loc>https://iriscaglayan.github.io/courses/grades.html</loc>
+    <lastmod>2026-12-15T12:09:32.665Z</lastmod>
+  </url>
+  <url>
+    <loc>https://iriscaglayan.github.io/index.html</loc>
     <lastmod>2026-12-15T06:07:45.227Z</lastmod>
   </url>
   <url>
-    <loc>https://iriscaglayan.github.io/REPO-NAME/projects/course-projects.html</loc>
-    <lastmod>2026-12-15T07:35:47.443Z</lastmod>
+    <loc>https://iriscaglayan.github.io/projects/index.html</loc>
+    <lastmod>2026-12-15T11:57:35.642Z</lastmod>
   </url>
   <url>
-    <loc>https://iriscaglayan.github.io/REPO-NAME/courses.html</loc>
-    <lastmod>2026-12-15T06:52:58.396Z</lastmod>
+    <loc>https://iriscaglayan.github.io/projects/course-projects.html</loc>
+    <lastmod>2026-12-15T11:54:29.520Z</lastmod>
   </url>
   <url>
-    <loc>https://iriscaglayan.github.io/REPO-NAME/projects/female-data-gap.html</loc>
-    <lastmod>2026-12-15T06:58:38.068Z</lastmod>
+    <loc>https://iriscaglayan.github.io/projects/female-data-gap.html</loc>
+    <lastmod>2026-12-15T12:05:24.643Z</lastmod>
+  </url>
+  <url>
+    <loc>https://iriscaglayan.github.io/courses/courses.html</loc>
+    <lastmod>2026-12-15T12:03:17.075Z</lastmod>
   </url>
 </urlset>

@@ -1,6 +1,7 @@
 ---
 title: "Master of Bioninformatics Course Projects"
 subtitle: "Course projects in graduate courses at UBC"
+description: "Selected graduate projects in data analysis and bioinformatics."
 ---
 
 ## Course Projects

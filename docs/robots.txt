@@ -1,1 +1,1 @@
-Sitemap: https://iriscaglayan.github.io/REPO-NAME/sitemap.xml
+Sitemap: https://iriscaglayan.github.io/sitemap.xml

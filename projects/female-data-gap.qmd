@@ -1,9 +1,17 @@
 ---
 title: "Female Data Gap in Biomedical Data"
+description: "Examining sex representation and survival events in cancer datasets."
 ---
 ## Course Projects
 
  Sex representation in cancer data | Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. |
 
 
-![Sex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.](images/fig1.png){fig-alt="Two bar charts showing the share of women and the number of deaths per sex in THCA, LUAD, COAD, STAD and ESCA." width="100%"}
+![Sex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.](../images/fig1.png)
+
+::: {.callout-note}
+## Project focus
+
+This project examines sex representation and the number of observed
+deaths available for survival analysis across five TCGA cancer types.
+:::

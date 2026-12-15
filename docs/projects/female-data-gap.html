@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Examining sex representation and survival events in cancer datasets.">
 
 <title>Female Data Gap in Biomedical Data – Iris Caglayan</title>
 <style>
@@ -274,28 +275,28 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../courses.html"> <i class="bi bi-book" role="img">
-</i> 
-<span class="menu-text">Courses</span></a>
-  </li>  
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
-      <i class="bi bi-journal-text" role="img">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-courses" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+      <i class="bi bi-book" role="img">
 </i> 
- <span class="menu-text">Projects</span>
+ <span class="menu-text">Courses</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-courses">    
         <li>
-    <a class="dropdown-item" href="../projects/course-projects.html">
- <span class="dropdown-text">Course Projects</span></a>
+    <a class="dropdown-item" href="../courses/courses.html">
+ <span class="dropdown-text">Course List</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../projects/female-data-gap.html">
- <span class="dropdown-text">Female Data Gap</span></a>
+    <a class="dropdown-item" href="../courses/grades.html">
+ <span class="dropdown-text">Grades</span></a>
   </li>  
     </ul>
   </li>
+  <li class="nav-item">
+    <a class="nav-link active" href="../projects/index.html" aria-current="page"> <i class="bi bi-journal-text" role="img">
+</i> 
+<span class="menu-text">Projects</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -330,14 +331,16 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../projects/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Projects</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../projects/course-projects.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Master of Bioninformatics Course Projects</span></a>
   </div>
 </li>
-        <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Course Projects</span></span>
-  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../projects/female-data-gap.html" class="sidebar-item-text sidebar-link active">
@@ -367,6 +370,11 @@ ul.task-list li input[type="checkbox"] {
 <h1 class="title">Female Data Gap in Biomedical Data</h1>
 </div>
 
+<div>
+  <div class="description">
+    Examining sex representation and survival events in cancer datasets.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -386,9 +394,22 @@ ul.task-list li input[type="checkbox"] {
 <p>Sex representation in cancer data | Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. |</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="images/fig1.png" class="img-fluid figure-img" style="width:100.0%" alt="Two bar charts showing the share of women and the number of deaths per sex in THCA, LUAD, COAD, STAD and ESCA."></p>
+<p><img src="../images/fig1.png" class="img-fluid figure-img"></p>
 <figcaption>Sex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.</figcaption>
 </figure>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Project focus
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This project examines sex representation and the number of observed deaths available for survival analysis across five TCGA cancer types.</p>
+</div>
 </div>
 
 
@@ -516,7 +537,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/iriscaglayan\.github\.io\/REPO-NAME");
+        var filterRegex = new RegExp("https:\/\/iriscaglayan\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

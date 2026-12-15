@@ -1,0 +1,23 @@
+---
+title: "Courses"
+subtitle: "Graduate coursework at UBC"
+execute:
+  echo: false
+---
+
+```{r}
+library(DT)
+
+courses <- data.frame(
+  Course = c("STAT 545A & B", "BIOF 520", "CPSC 536R"),
+  Grades  = c(99,100,95)
+)
+
+datatable(courses, rownames = FALSE)
+```
+
+::: {.callout-note}
+## Note
+
+These grades are not official and are provided for course purposes only. Official grades can be obtained from the University of British Columbia's student records.
+:::

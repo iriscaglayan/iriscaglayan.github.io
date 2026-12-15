@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "courses/grades.html",
+    "href": "courses/grades.html",
+    "title": "Courses",
+    "section": "",
+    "text": "NoteNote\n\n\n\nThese grades are not official and are provided for course purposes only. Official grades can be obtained from the University of British Columbia’s student records."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Iris Caglayan",
@@ -14,12 +21,23 @@
     "text": "Education\nUniversity of British Columbia | Vancouver, BC M.Sc. Bioinformatics | 2026 – present Cognitive Systems and Data Science | 2021 – 2026"
   },
   {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Explore my graduate coursework and bioinformatics projects.\n\n\n\n\n\n\n\n\n\n\n\nFemale Data Gap in Biomedical Data\n\n\nExamining sex representation and survival events in cancer datasets.\n\n\n\n\n\n\n\n\n\nMaster of Bioninformatics Course Projects\n\n\nSelected graduate projects in data analysis and bioinformatics.\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Projects"
+    ]
+  },
+  {
     "objectID": "projects/course-projects.html",
     "href": "projects/course-projects.html",
     "title": "Master of Bioninformatics Course Projects",
     "section": "",
     "text": "Course | Project | Explanation |\nSTAT 545A & B | Data analysis and visualization in R | A series of RStudio projects on cleaning, analysing and visualizing data, with results shared as reproducible reports. |\nBIOF 520 | Sex representation in cancer data | A Nextflow pipeline that measures how well women and men are represented in cancer datasets and how many deaths per sex a survival model can learn from. |\nCPSC 536R | ReAdapt: Cleaning spatial data without erasing biology | A tool that removes contamination from spatial transcriptomics data while keeping real biological signal, using phase-aware decontamination with SPLIT. |",
     "crumbs": [
+      "Projects",
       "Master of Bioninformatics Course Projects"
     ]
   },
@@ -30,6 +48,7 @@
     "section": "",
     "text": "Course | Project | Explanation |\nSTAT 545A & B | Data analysis and visualization in R | A series of RStudio projects on cleaning, analysing and visualizing data, with results shared as reproducible reports. |\nBIOF 520 | Sex representation in cancer data | A Nextflow pipeline that measures how well women and men are represented in cancer datasets and how many deaths per sex a survival model can learn from. |\nCPSC 536R | ReAdapt: Cleaning spatial data without erasing biology | A tool that removes contamination from spatial transcriptomics data while keeping real biological signal, using phase-aware decontamination with SPLIT. |",
     "crumbs": [
+      "Projects",
       "Master of Bioninformatics Course Projects"
     ]
   },
@@ -38,8 +57,9 @@
     "href": "projects/female-data-gap.html",
     "title": "Female Data Gap in Biomedical Data",
     "section": "",
-    "text": "Sex representation in cancer data | Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. |\n\n\n\nSex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.",
+    "text": "Sex representation in cancer data | Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. |\n\n\n\nSex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.\n\n\n\n\n\n\n\n\nNoteProject focus\n\n\n\nThis project examines sex representation and the number of observed deaths available for survival analysis across five TCGA cancer types.",
     "crumbs": [
+      "Projects",
       "Female Data Gap in Biomedical Data"
     ]
   },
@@ -48,8 +68,9 @@
     "href": "projects/female-data-gap.html#course-projects",
     "title": "Female Data Gap in Biomedical Data",
     "section": "",
-    "text": "Sex representation in cancer data | Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. |\n\n\n\nSex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.",
+    "text": "Sex representation in cancer data | Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. |\n\n\n\nSex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.\n\n\n\n\n\n\n\n\nNoteProject focus\n\n\n\nThis project examines sex representation and the number of observed deaths available for survival analysis across five TCGA cancer types.",
     "crumbs": [
+      "Projects",
       "Female Data Gap in Biomedical Data"
     ]
   }

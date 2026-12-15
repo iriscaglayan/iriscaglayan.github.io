@@ -1,44 +1,48 @@
+
 project:
   type: website
   output-dir: docs
 
 website:
   title: "Iris Caglayan"
+  site-url: https://iriscaglayan.github.io/
+  repo-url: https://github.com/iriscaglayan/iriscaglayan.github.io
   favicon: images/favicon.png
-  site-url: https://iriscaglayan.github.io/REPO-NAME
-  repo-url: https://github.com/iriscaglayan/REPO-NAME
+
   navbar:
     search: true
     left:
       - href: index.qmd
         text: Home
         icon: house
-      - href: courses.qmd
-        text: Courses
+
+      - text: Courses
         icon: book
-      - text: Projects
-        icon: journal-text
         menu:
-          - href: projects/course-projects.qmd
-            text: Course Projects
-          - href: projects/female-data-gap.qmd
-            text: Female Data Gap
+          - href: courses/courses.qmd
+            text: Course List
+          - href: courses/grades.qmd
+            text: Grades
+
+      - href: projects/index.qmd
+        text: Projects
+        icon: journal-text
+
     right:
       - icon: github
         href: https://github.com/iriscaglayan
+
   sidebar:
     - id: projects
       title: "Research Projects"
       style: "docked"
       contents:
+        - projects/index.qmd
         - projects/course-projects.qmd
-        - section: "Course Projects"
-          contents: projects/course-projects/*.qmd
         - projects/female-data-gap.qmd
 
 format:
   html:
     theme:
-      light: [pulse, custom.scss]
-      dark: [darkly, custom.scss]
+     custom.scss
     toc: true

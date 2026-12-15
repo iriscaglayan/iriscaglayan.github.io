@@ -273,28 +273,28 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./courses.html"> <i class="bi bi-book" role="img">
-</i> 
-<span class="menu-text">Courses</span></a>
-  </li>  
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
-      <i class="bi bi-journal-text" role="img">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-courses" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+      <i class="bi bi-book" role="img">
 </i> 
- <span class="menu-text">Projects</span>
+ <span class="menu-text">Courses</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-courses">    
         <li>
-    <a class="dropdown-item" href="./projects/course-projects.html">
- <span class="dropdown-text">Course Projects</span></a>
+    <a class="dropdown-item" href="./courses/courses.html">
+ <span class="dropdown-text">Course List</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./projects/female-data-gap.html">
- <span class="dropdown-text">Female Data Gap</span></a>
+    <a class="dropdown-item" href="./courses/grades.html">
+ <span class="dropdown-text">Grades</span></a>
   </li>  
     </ul>
   </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./projects/index.html"> <i class="bi bi-journal-text" role="img">
+</i> 
+<span class="menu-text">Projects</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -477,7 +477,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/iriscaglayan\.github\.io\/REPO-NAME");
+        var filterRegex = new RegExp("https:\/\/iriscaglayan\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

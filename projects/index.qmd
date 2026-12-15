@@ -1,0 +1,11 @@
+---
+title: "Projects"
+listing:
+  contents:
+    - course-projects.qmd
+    - female-data-gap.qmd
+  type: grid
+  fields: [title, description]
+---
+
+Explore my graduate coursework and bioinformatics projects.

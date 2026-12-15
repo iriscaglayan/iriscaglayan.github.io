@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Selected graduate projects in data analysis and bioinformatics.">
 
 <title>Master of Bioninformatics Course Projects – Iris Caglayan</title>
 <style>
@@ -274,28 +275,28 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../courses.html"> <i class="bi bi-book" role="img">
-</i> 
-<span class="menu-text">Courses</span></a>
-  </li>  
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
-      <i class="bi bi-journal-text" role="img">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-courses" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+      <i class="bi bi-book" role="img">
 </i> 
- <span class="menu-text">Projects</span>
+ <span class="menu-text">Courses</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-courses">    
         <li>
-    <a class="dropdown-item" href="../projects/course-projects.html">
- <span class="dropdown-text">Course Projects</span></a>
+    <a class="dropdown-item" href="../courses/courses.html">
+ <span class="dropdown-text">Course List</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../projects/female-data-gap.html">
- <span class="dropdown-text">Female Data Gap</span></a>
+    <a class="dropdown-item" href="../courses/grades.html">
+ <span class="dropdown-text">Grades</span></a>
   </li>  
     </ul>
   </li>
+  <li class="nav-item">
+    <a class="nav-link active" href="../projects/index.html" aria-current="page"> <i class="bi bi-journal-text" role="img">
+</i> 
+<span class="menu-text">Projects</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -330,14 +331,16 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../projects/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Projects</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../projects/course-projects.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Master of Bioninformatics Course Projects</span></a>
   </div>
 </li>
-        <li class="sidebar-item sidebar-item-section">
-      <span class="sidebar-item-text sidebar-link text-start">
- <span class="menu-text">Course Projects</span></span>
-  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../projects/female-data-gap.html" class="sidebar-item-text sidebar-link">
@@ -368,6 +371,11 @@ ul.task-list li input[type="checkbox"] {
 <p class="subtitle lead">Course projects in graduate courses at UBC</p>
 </div>
 
+<div>
+  <div class="description">
+    Selected graduate projects in data analysis and bioinformatics.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -514,7 +522,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/iriscaglayan\.github\.io\/REPO-NAME");
+        var filterRegex = new RegExp("https:\/\/iriscaglayan\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
