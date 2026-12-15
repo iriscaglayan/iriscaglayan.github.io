@@ -1,17 +1,15 @@
 project:
   type: website
-  output-dir: docs          # GitHub Pages serves from /docs on main
+  output-dir: docs          
 
 website:
   title: "Iris | Bioinformatics"
-  favicon: images/favicon.svg
-  site-url: https://USERNAME.github.io/REPO-NAME
-  repo-url: https://github.com/USERNAME/REPO-NAME
+  site-url: https://iriscaglayan.github.io/REPO-NAME
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - text: Research            # drop-down menu
+      - text: Research           
         menu:
           - href: research/gastric-cancer.qmd
             text: Gastric Cancer
@@ -23,13 +21,13 @@ website:
         text: Resources
     right:
       - icon: github
-        href: https://github.com/USERNAME/REPO-NAME
+        href: https://github.com/iriscaglayan
   page-footer:
     center: "© 2026 Iris · Built with Quarto"
 
 format:
   html:
     theme:
-      light: [flatly, custom.scss]   # non-default theme + small tweaks
+      - cosmo
     toc: true
     smooth-scroll: true

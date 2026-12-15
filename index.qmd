@@ -1,6 +1,5 @@
 ---
 title: "Hi, I'm Iris"
-image: images/profile.svg
 about:
   template: trestles
   image-shape: round
@@ -8,17 +7,16 @@ about:
   links:
     - icon: github
       text: GitHub
-      href: https://github.com/USERNAME
+      href: https://github.com/iriscaglayan
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com/in/USERNAME
+      href: https://linkedin.com/in/iriscaglayan
     - icon: envelope
       text: Email
-      href: mailto:you@example.com
+      href: mailto:iriscaglayan@gmail.com
 ---
 
-I'm a Master's student in **Bioinformatics at UBC**. I build computational tools
-for cancer research and care about closing the female data gap in biomedical data.
+I'm a Master's student in **Bioinformatics at UBC**. I have expertise in building computational tools for antimicrobial peptides and cancer research and care about closing the female data gap in biomedical data.
 
 ## Education
 
