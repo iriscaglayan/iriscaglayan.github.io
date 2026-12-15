@@ -24,6 +24,16 @@
     ]
   },
   {
+    "objectID": "projects/course-projects.html#course-projects",
+    "href": "projects/course-projects.html#course-projects",
+    "title": "Master of Bioninformatics Course Projects",
+    "section": "",
+    "text": "Course | Project | Explanation |\nSTAT 545A & B | Data analysis and visualization in R | A series of RStudio projects on cleaning, analysing and visualizing data, with results shared as reproducible reports. |\nBIOF 520 | Sex representation in cancer data | A Nextflow pipeline that measures how well women and men are represented in cancer datasets and how many deaths per sex a survival model can learn from. |\nCPSC 536R | ReAdapt: Cleaning spatial data without erasing biology | A tool that removes contamination from spatial transcriptomics data while keeping real biological signal, using phase-aware decontamination with SPLIT. |",
+    "crumbs": [
+      "Master of Bioninformatics Course Projects"
+    ]
+  },
+  {
     "objectID": "projects/female-data-gap.html",
     "href": "projects/female-data-gap.html",
     "title": "Female Data Gap in Biomedical Data",
@@ -34,26 +44,6 @@
     ]
   },
   {
-    "objectID": "projects/female-data-gap.html#current-courses",
-    "href": "projects/female-data-gap.html#current-courses",
-    "title": "Female Data Gap in Biomedical Data",
-    "section": "",
-    "text": "Many cancer datasets contain far fewer women than men. A model trained on these data learns mostly from male patients, so it may work worse for women. I looked at the sex distribution in five cancer types from TCGA and asked how many deaths per sex a survival model actually has to learn from.\n\n\n\nSex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.",
-    "crumbs": [
-      "Female Data Gap in Biomedical Data"
-    ]
-  },
-  {
-    "objectID": "projects/course-projects.html#current-courses",
-    "href": "projects/course-projects.html#current-courses",
-    "title": "Master of Bioninformatics Course Projects",
-    "section": "",
-    "text": "Course\nProject\n\n\n\n\n\n\nSTAT 545A & B\nVarious R studio projects on data analysis and visualization\n\n\n\n\nBIOF 520\nNexflow pipeline for analyzing gender representation in cancer data\n\n\n\n\nCPSC 536R\nReAdapt: Cleaning spatial data without erasing biology: phase-aware decontamination with SPLIT\n\n\n\n\n\n\nCreated a tool to clean spatial transcriptomics data without erasing biological signals using phase-aware decontamination with SPLIT",
-    "crumbs": [
-      "Master of Bioninformatics Course Projects"
-    ]
-  },
-  {
     "objectID": "projects/female-data-gap.html#course-projects",
     "href": "projects/female-data-gap.html#course-projects",
     "title": "Female Data Gap in Biomedical Data",
@@ -61,16 +51,6 @@
     "text": "Sex representation in cancer data | Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. |\n\n\n\nSex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.",
     "crumbs": [
       "Female Data Gap in Biomedical Data"
-    ]
-  },
-  {
-    "objectID": "projects/course-projects.html#course-projects",
-    "href": "projects/course-projects.html#course-projects",
-    "title": "Master of Bioninformatics Course Projects",
-    "section": "",
-    "text": "Course | Project | Explanation |\nSTAT 545A & B | Data analysis and visualization in R | A series of RStudio projects on cleaning, analysing and visualizing data, with results shared as reproducible reports. |\nBIOF 520 | Sex representation in cancer data | A Nextflow pipeline that measures how well women and men are represented in cancer datasets and how many deaths per sex a survival model can learn from. |\nCPSC 536R | ReAdapt: Cleaning spatial data without erasing biology | A tool that removes contamination from spatial transcriptomics data while keeping real biological signal, using phase-aware decontamination with SPLIT. |",
-    "crumbs": [
-      "Master of Bioninformatics Course Projects"
     ]
   }
 ]
