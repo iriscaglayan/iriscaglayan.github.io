@@ -64,8 +64,8 @@
     ]
   },
   {
-    "objectID": "projects/female-data-gap.html#course-projects",
-    "href": "projects/female-data-gap.html#course-projects",
+    "objectID": "projects/female-data-gap.html#overview",
+    "href": "projects/female-data-gap.html#overview",
     "title": "Female Data Gap in Biomedical Data",
     "section": "",
     "text": "Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from.\n\n\n\nSex distribution and deaths per sex in five TCGA cancers. The dashed line on the right marks 40 deaths.\n\n\n\n\n\n\n\n\nNoteProject focus\n\n\n\nThis project examines sex representation and the number of observed deaths available for survival analysis across five TCGA cancer types.",

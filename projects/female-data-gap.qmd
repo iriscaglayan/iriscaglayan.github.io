@@ -2,7 +2,7 @@
 title: "Female Data Gap in Biomedical Data"
 description: "Examining sex representation and survival events in cancer datasets."
 ---
-## Course Projects
+## Overview
 
 Many cancer datasets contain far fewer women than men, so models trained on them learn mostly from male patients and may work worse for women. I measured the sex distribution in five TCGA cancer types and counted how many deaths per sex a survival model has to learn from. 
 
