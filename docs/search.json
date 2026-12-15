@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "Tools I use regularly\n\n\n\n\n\n\n\n\nTool\nCategory\nLanguage\nWhat I use it for\n\n\n\n\nScanpy\nSingle-cell\nPython\nQC, clustering, visualisation\n\n\nSeurat\nSingle-cell\nR\nIntegration and marker genes\n\n\nPyTorch\nDeep learning\nPython\nBuilding encoder-decoder models\n\n\nSnakemake\nWorkflows\nPython\nReproducible pipelines\n\n\nQuarto\nPublishing\nMarkdown\nThis website!"
-  },
-  {
-    "objectID": "resources.html#bioinformatics-toolkit",
-    "href": "resources.html#bioinformatics-toolkit",
-    "title": "Resources",
-    "section": "",
-    "text": "Tools I use regularly\n\n\n\n\n\n\n\n\nTool\nCategory\nLanguage\nWhat I use it for\n\n\n\n\nScanpy\nSingle-cell\nPython\nQC, clustering, visualisation\n\n\nSeurat\nSingle-cell\nR\nIntegration and marker genes\n\n\nPyTorch\nDeep learning\nPython\nBuilding encoder-decoder models\n\n\nSnakemake\nWorkflows\nPython\nReproducible pipelines\n\n\nQuarto\nPublishing\nMarkdown\nThis website!"
-  },
-  {
-    "objectID": "resources.html#learning-links",
-    "href": "resources.html#learning-links",
-    "title": "Resources",
-    "section": "Learning links",
-    "text": "Learning links\n\nQuarto documentation\nScanpy tutorials"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Hi, I’m Iris",

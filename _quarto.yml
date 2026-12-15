@@ -4,7 +4,6 @@ project:
 
 website:
   title: "Iris | Bioinformatics"
-  site-url: https://iriscaglayan.github.io/REPO-NAME
   navbar:
     left:
       - href: index.qmd
@@ -17,8 +16,6 @@ website:
             text: Female Data Gap
       - href: projects/index.qmd
         text: Projects
-      - href: resources.qmd
-        text: Resources
     right:
       - icon: github
         href: https://github.com/iriscaglayan
