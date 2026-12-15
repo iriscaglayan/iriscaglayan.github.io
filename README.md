@@ -10,5 +10,8 @@ Install Quarto and R, then run `install.packages("DT")` and `quarto render`.
 
 I used AI (Claude) as a support tool while building this site. It helped me:
 
-- fix the structure and indentation of my `_quarto.yml` file
+- fix the structure and indentation of my `_quarto.yml` file when I was getting rendering errors
 - design the favicon
+
+I affirm that Generative AI was not used to generate text, code, or comments for 
+my assessments. 
