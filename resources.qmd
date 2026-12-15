@@ -1,0 +1,21 @@
+---
+title: "Resources"
+subtitle: "Tools I use in my work"
+---
+
+## Bioinformatics toolkit
+
+| Tool | Category | Language | What I use it for |
+|:-----|:---------|:---------|:------------------|
+| Scanpy | Single-cell | Python | QC, clustering, visualisation |
+| Seurat | Single-cell | R | Integration and marker genes |
+| PyTorch | Deep learning | Python | Building encoder-decoder models |
+| Snakemake | Workflows | Python | Reproducible pipelines |
+| Quarto | Publishing | Markdown | This website! |
+
+: Tools I use regularly {.striped .hover tbl-colwidths="[20,20,15,45]"}
+
+## Learning links
+
+- [Quarto documentation](https://quarto.org/docs/guide/)
+- [Scanpy tutorials](https://scanpy.readthedocs.io/en/stable/tutorials/index.html)

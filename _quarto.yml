@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages serves from /docs on main
+
+website:
+  title: "Iris | Bioinformatics"
+  favicon: images/favicon.svg
+  site-url: https://USERNAME.github.io/REPO-NAME
+  repo-url: https://github.com/USERNAME/REPO-NAME
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Research            # drop-down menu
+        menu:
+          - href: research/gastric-cancer.qmd
+            text: Gastric Cancer
+          - href: research/female-data-gap.qmd
+            text: Female Data Gap
+      - href: projects/index.qmd
+        text: Projects
+      - href: resources.qmd
+        text: Resources
+    right:
+      - icon: github
+        href: https://github.com/USERNAME/REPO-NAME
+  page-footer:
+    center: "© 2026 Iris · Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: [flatly, custom.scss]   # non-default theme + small tweaks
+    toc: true
+    smooth-scroll: true

@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Tools I use regularly\n\n\n\n\n\n\n\n\nTool\nCategory\nLanguage\nWhat I use it for\n\n\n\n\nScanpy\nSingle-cell\nPython\nQC, clustering, visualisation\n\n\nSeurat\nSingle-cell\nR\nIntegration and marker genes\n\n\nPyTorch\nDeep learning\nPython\nBuilding encoder-decoder models\n\n\nSnakemake\nWorkflows\nPython\nReproducible pipelines\n\n\nQuarto\nPublishing\nMarkdown\nThis website!"
+  },
+  {
+    "objectID": "resources.html#bioinformatics-toolkit",
+    "href": "resources.html#bioinformatics-toolkit",
+    "title": "Resources",
+    "section": "",
+    "text": "Tools I use regularly\n\n\n\n\n\n\n\n\nTool\nCategory\nLanguage\nWhat I use it for\n\n\n\n\nScanpy\nSingle-cell\nPython\nQC, clustering, visualisation\n\n\nSeurat\nSingle-cell\nR\nIntegration and marker genes\n\n\nPyTorch\nDeep learning\nPython\nBuilding encoder-decoder models\n\n\nSnakemake\nWorkflows\nPython\nReproducible pipelines\n\n\nQuarto\nPublishing\nMarkdown\nThis website!"
+  },
+  {
+    "objectID": "resources.html#learning-links",
+    "href": "resources.html#learning-links",
+    "title": "Resources",
+    "section": "Learning links",
+    "text": "Learning links\n\nQuarto documentation\nScanpy tutorials"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Iris",
+    "section": "",
+    "text": "I’m a Master’s student in Bioinformatics at UBC. I build computational tools for cancer research and care about closing the female data gap in biomedical data."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Hi, I’m Iris",
+    "section": "Education",
+    "text": "Education\nUniversity of British Columbia | Vancouver, BC M.Sc. Bioinformatics | 2026 – present"
+  },
+  {
+    "objectID": "index.html#interests",
+    "href": "index.html#interests",
+    "title": "Hi, I’m Iris",
+    "section": "Interests",
+    "text": "Interests\n\nDeep learning for cancer genomics\nSingle-cell and spatial transcriptomics\nWomen’s health and sex-aware data analysis"
+  }
+]

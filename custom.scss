@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+$primary: #7b3f61;          // deep plum
+$navbar-bg: #7b3f61;
+$link-color: #a24d7c;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+.table {
+  border-radius: 6px;
+  overflow: hidden;
+}

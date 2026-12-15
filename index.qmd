@@ -1,0 +1,32 @@
+---
+title: "Hi, I'm Iris"
+image: images/profile.svg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/USERNAME
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/USERNAME
+    - icon: envelope
+      text: Email
+      href: mailto:you@example.com
+---
+
+I'm a Master's student in **Bioinformatics at UBC**. I build computational tools
+for cancer research and care about closing the female data gap in biomedical data.
+
+## Education
+
+**University of British Columbia** | Vancouver, BC
+M.Sc. Bioinformatics | 2026 – present
+
+## Interests
+
+- Deep learning for cancer genomics
+- Single-cell and spatial transcriptomics
+- Women's health and sex-aware data analysis
