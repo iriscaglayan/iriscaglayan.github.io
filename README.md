@@ -4,6 +4,11 @@ Goal of this project is creating a personal website that will presents my academ
 
 The website is built with Quarto, website: https://iriscaglayan.github.io/
 
-AI usage:
+## Reproduce
+Install Quarto and R, then run `install.packages("DT")` and `quarto render`.
 
-I'veused AI with my theme creation I've ve created _quarto.yml but at some point I did misalign things after I've added my projects and AI helped me align everyhting on the _quarto.yml file.
+
+I used AI (Claude) as a support tool while building this site. It helped me:
+
+- fix the structure and indentation of my `_quarto.yml` file
+- design the favicon

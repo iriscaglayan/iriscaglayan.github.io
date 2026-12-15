@@ -20,6 +20,7 @@ I'm a Master's student in **Bioinformatics at UBC**. I have expertise in buildin
 
 ## Education
 
-**University of British Columbia** | Vancouver, BC
-M.Sc. Bioinformatics | 2026 – present
-Cognitive Systems and Data Science | 2021 – 2026
+## Education
+
+- **M.Sc. Bioinformatics**, University of British Columbia | 2026 – present
+- **B.Sc. Cognitive Systems and Data Science**, University of British Columbia | 2021 – 2026

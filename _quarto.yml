@@ -43,6 +43,5 @@ website:
 
 format:
   html:
-    theme:
-     custom.scss
+    theme: [pulse, custom.scss]
     toc: true
