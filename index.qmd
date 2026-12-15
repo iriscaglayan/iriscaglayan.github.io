@@ -1,9 +1,9 @@
 ---
-title: "Hi, I'm Iris"
+title: "Iris Caglayan"
 about:
   template: trestles
+  image: images/iris.jpeg
   image-shape: round
-  image-width: 14em
   links:
     - icon: github
       text: GitHub
@@ -22,9 +22,4 @@ I'm a Master's student in **Bioinformatics at UBC**. I have expertise in buildin
 
 **University of British Columbia** | Vancouver, BC
 M.Sc. Bioinformatics | 2026 – present
-
-## Interests
-
-- Deep learning for cancer genomics
-- Single-cell and spatial transcriptomics
-- Women's health and sex-aware data analysis
+Cognitive Systems and Data Science | 2021 – 2026

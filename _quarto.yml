@@ -1,30 +1,44 @@
 project:
   type: website
-  output-dir: docs          
+  output-dir: docs
 
 website:
-  title: "Iris | Bioinformatics"
+  title: "Iris Caglayan"
+  favicon: images/favicon.png
+  site-url: https://iriscaglayan.github.io/REPO-NAME
+  repo-url: https://github.com/iriscaglayan/REPO-NAME
   navbar:
+    search: true
     left:
       - href: index.qmd
         text: Home
-      - text: Research           
+        icon: house
+      - href: courses.qmd
+        text: Courses
+        icon: book
+      - text: Projects
+        icon: journal-text
         menu:
-          - href: research/gastric-cancer.qmd
-            text: Gastric Cancer
-          - href: research/female-data-gap.qmd
+          - href: projects/course-projects.qmd
+            text: Course Projects
+          - href: projects/female-data-gap.qmd
             text: Female Data Gap
-      - href: projects/index.qmd
-        text: Projects
     right:
       - icon: github
         href: https://github.com/iriscaglayan
-  page-footer:
-    center: "© 2026 Iris · Built with Quarto"
+  sidebar:
+    - id: projects
+      title: "Research Projects"
+      style: "docked"
+      contents:
+        - projects/course-projects.qmd
+        - section: "Course Projects"
+          contents: projects/course-projects/*.qmd
+        - projects/female-data-gap.qmd
 
 format:
   html:
     theme:
-      - cosmo
+      light: [pulse, custom.scss]
+      dark: [darkly, custom.scss]
     toc: true
-    smooth-scroll: true

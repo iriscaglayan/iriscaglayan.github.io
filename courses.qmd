@@ -1,0 +1,22 @@
+---
+title: "Courses"
+subtitle: "Graduate coursework at UBC"
+execute:
+  echo: false
+---
+
+```{r}
+library(DT)
+
+courses <- data.frame(
+  Status = c("Current", "Current", "Current", "Upcoming", "Upcoming"),
+  Course = c("STAT 545A & B", "BIOF 520", "CPSC 536R", "BIOF 507", "MEDG 505"),
+  Title  = c("Data Visualization and Communication",
+             "Bioinformatics Algorithms",
+             "Deep Learning for Biomedical Data",
+             "Bioinformatics Algorithms",
+             "Cancer Genomics")
+)
+
+datatable(courses, rownames = FALSE)
+```

@@ -1,0 +1,16 @@
+---
+title: "Master of Bioninformatics Course Projects"
+subtitle: "Course projects in graduate courses at UBC"
+---
+
+## Course Projects
+
+| Course | Project | Explanation |
+| **STAT 545A & B** | Data analysis and visualization in R | A series of RStudio projects on cleaning, analysing and visualizing data, with results shared as reproducible reports. |
+| **BIOF 520** | Sex representation in cancer data | A Nextflow pipeline that measures how well women and men are represented in cancer datasets and how many deaths per sex a survival model can learn from. |
+| **CPSC 536R** | ReAdapt: Cleaning spatial data without erasing biology | A tool that removes contamination from spatial transcriptomics data while keeping real biological signal, using phase-aware decontamination with SPLIT. |
+
+
+
+
+
