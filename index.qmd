@@ -18,7 +18,6 @@ about:
 
 I'm a Master's student in **Bioinformatics at UBC**. I have expertise in building computational tools for antimicrobial peptides and cancer research and care about closing the female data gap in biomedical data.
 
-## Education
 
 ## Education
 

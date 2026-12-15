@@ -2,7 +2,7 @@
   {
     "objectID": "courses/grades.html",
     "href": "courses/grades.html",
-    "title": "Courses",
+    "title": "Grades",
     "section": "",
     "text": "NoteNote\n\n\n\nThese grades are not official and are provided for course purposes only. Official grades can be obtained from the University of British Columbia’s student records."
   },
@@ -16,13 +16,6 @@
   {
     "objectID": "index.html#education",
     "href": "index.html#education",
-    "title": "Iris Caglayan",
-    "section": "Education",
-    "text": "Education"
-  },
-  {
-    "objectID": "index.html#education-1",
-    "href": "index.html#education-1",
     "title": "Iris Caglayan",
     "section": "Education",
     "text": "Education\n\nM.Sc. Bioinformatics, University of British Columbia | 2026 – present\nB.Sc. Cognitive Systems and Data Science, University of British Columbia | 2021 – 2026"
