@@ -7,7 +7,7 @@ The website is built with Quarto, website: https://iriscaglayan.github.io/
 ## Reproduce
 Install Quarto and R, then run `install.packages("DT")` and `quarto render`.
 
-
+### Artifical Intelligence Usage
 I used AI (Claude) as a support tool while building this site. It helped me:
 
 - fix the structure and indentation of my `_quarto.yml` file when I was getting rendering errors
