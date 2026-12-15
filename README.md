@@ -1,5 +1,6 @@
-This website presents my academic background, graduate coursework,
-and bioinformatics projects at the University of British Columbia.
+## Personal Website with Quarto
+
+Goal of this project is creating a personal website that will presents my academic background, graduate coursework,and bioinformatics projects at the University of British Columbia while learning how to use Quarto.
 
 The website is built with Quarto, website: https://iriscaglayan.github.io/
 
